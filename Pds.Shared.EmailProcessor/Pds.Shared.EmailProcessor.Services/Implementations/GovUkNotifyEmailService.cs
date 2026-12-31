@@ -92,7 +92,7 @@ namespace Pds.Shared.EmailProcessor.Services.Implementations
 
             try
             {
-                _logger.LogInformation($"Sending template id [{notification.TemplateId}; to email [{notification.EmailAddress}];");
+                _logger.LogInformation($"Sending template id [{notification.TemplateId}]");
                 string apiKey = GetApiKey(notification.NotifyApiKeySecretName);
 
                 var response = _clientProxy.SendEmail(

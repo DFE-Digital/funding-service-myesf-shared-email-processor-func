@@ -22,8 +22,8 @@
     <PackageReference Include="GovukNotify" Version="8.2.0" />
     <PackageReference Include="JWT" Version="11.1.0" />
     <PackageReference Include="Microsoft.Azure.Functions.Extensions" Version="1.1.0" />
-    <PackageReference Include="Pds.Admin.Api.Client" Version="5.0.2" />
-    <PackageReference Include="Pds.Core.AzureStorage" Version="3.0.2" />
+    <PackageReference Include="Pds.Admin.Api.Client" Version="5.0.3" />
+    <PackageReference Include="Pds.Core.AzureStorage" Version="3.0.3" />
     <PackageReference Include="Pds.Core.CodeAnalysis.StyleCop" Version="2.0.0" />
   </ItemGroup>
 
